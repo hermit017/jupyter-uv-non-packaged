@@ -24,22 +24,16 @@ Reusable template for Jupyter notebook labs, coursework, and exploratory data/ML
 
 ## Quick Start (New Project)
 
-### Option A: Copy from local template
-```bash
-cp -r ~/templates/jupyter-uv-non-packaged my-new-project
-cd my-new-project
-git init -b main
-uv sync
-bash scripts/setup_git_notebook.sh
-```
-
-### Option B: Use as a GitHub Template Repository
-1. Push this folder to GitHub and enable **Settings → General → Template repository**.
-2. Create a new repo from the template, clone it, and run:
+### Option A: From the GitHub CLI
    ```bash
+   gh repo create my-new-project --template hermit017/jupyter-uv-non-packaged --private --clone
+   cd my-new-project
    uv sync
    bash scripts/setup_git_notebook.sh
    ```
+
+### Option B: From GitHub
+Click the green button **"Use this template" --> "Create new repository"**
 
 ---
 
