@@ -1,0 +1,6 @@
+# Normalize line endings and attach structural Jupyter notebook merge/clean/diff drivers
+*.ipynb filter=ipynb-clean merge=ipynb diff=ipynb text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.toml text eol=lf

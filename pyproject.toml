@@ -1,0 +1,17 @@
+[project]
+name = "jupyter-uv-project"
+version = "0.1.0"
+description = "Jupyter notebook workspace managed with uv and structural Git merge guardrails"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "nbconvert",
+    "nbformat",
+    "numpy",
+    "pandas",
+]
+
+[tool.uv]
+package = false
