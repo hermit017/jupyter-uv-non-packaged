@@ -33,7 +33,12 @@ Reusable template for Jupyter notebook labs, coursework, and exploratory data/ML
    ```
 
 ### Option B: From GitHub
-Click the green button **"Use this template" --> "Create new repository"**
+1. Click the green button **"Use this template" --> "Create new repository"**
+2. Once inside the cloned project run: 
+```bash
+    uv sync
+    bash scripts/setup_git_notebook.sh
+```
 
 ---
 
